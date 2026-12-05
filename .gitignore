@@ -1,0 +1,6 @@
+/vendor/
+.DS_Store
+/application/logs/*
+!/application/logs/index.html
+/application/config/database.php
+CDSCO_SAE_REPORT_*
